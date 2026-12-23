@@ -88,7 +88,7 @@ FIREBASE = "https://firebase.google.com/support/privacy"
 COLUMNS = ("Data", "Purpose", "Legal basis", "Retention")
 SERVICES = [
     ("Google AdMob", GOOGLE, "https://policies.google.com/technologies/ads",
-     "Advertising identifier (IDFA, only if you allow tracking), IP address, device and app information, ad impressions and taps, and your answer in the consent form.",
+     "Advertising identifier (IDFA, only if you allow tracking), IP address and the approximate location Google derives from it, device and app information, ad impressions and taps, and your answer in the consent form.",
      "Showing ads in the free version: a full-screen ad at some points after a séance ends, and a video you may choose to watch for more questions. Personalised only with your consent. Never chosen from what you ask.",
      "Personalised ads: consent, art. 6(1)(a) GDPR and art. 5(3) ePrivacy. Limited ads: legitimate interest in funding the free app, art. 6(1)(f) GDPR.",
      "Set by Google. Outside the EEA."),
@@ -135,7 +135,7 @@ PRIVACY = f'''<h1>Privacy Policy</h1><p class="small">Last updated: {UPDATED}</p
 <table><thead><tr><th scope="col">Service</th>{"".join(f'<th scope="col">{c}</th>' for c in COLUMNS)}</tr></thead><tbody>{ROWS}</tbody></table>
 <p>Usage events describe how the app is used, such as onboarding steps, features opened, offer screens and purchases with plan, price and currency. They never contain what you asked, what the board answered or any words of a presence.</p>
 <h2>5. Permissions</h2><p>The app asks for these only in context, and works without them. Change them anytime in Settings on your iPhone.</p><ul>
-<li><strong>Microphone.</strong> So you can ask the board out loud. It listens only while Speak is on. Speech becomes text on the iPhone; nothing is recorded or kept. The system may download Apple's language model the first time. You can always type instead.</li>
+<li><strong>Microphone.</strong> So you can ask the board out loud. It listens only while Speak is on. Speech becomes text on the iPhone; no audio is recorded or kept. The question itself stays in the journal on your iPhone until you delete it. The system may download Apple's language model the first time. You can always type instead.</li>
 <li><strong>Notifications.</strong> For the nightly call at the hour you choose, a reminder at nightfall, and a reminder before a free trial ends. They are scheduled on the iPhone.</li>
 <li><strong>Tracking.</strong> Asked once. If you choose Ask App Not to Track, the advertising identifier is not shared.</li></ul>
 <p>The radar reads the iPhone's magnetic field sensor. The readings are not sent anywhere.</p>
