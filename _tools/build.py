@@ -3,7 +3,7 @@
 import os
 from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE, MAIL, UPDATED = "https://hauntry.com", "support@hauntry.com", "December 23, 2026"
+SITE, MAIL, UPDATED = "https://hauntry.com", "iosallapps@icloud.com", "December 23, 2026"
 MAILTO = f'<a href="mailto:{MAIL}">{MAIL}</a>'
 
 
